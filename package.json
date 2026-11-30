@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "@huggingface/tokenizers": "0.2.0",
-    "@types/node": "^22.19.0",
+    "@types/node": "^22.20.7",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "@vitejs/plugin-react": "^5.0.4",
